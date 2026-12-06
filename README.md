@@ -346,8 +346,8 @@ admin.html
     <div class="cards">
 
         <div class="card">
-            <img src="profile.jpg" alt="Owner">
-            <h2>A JOHN RYAN </h2>
+            <img src="26003316.jpg" alt="Owner">
+            <h2> Thilack </h2>
             <p>Owner</p>
         </div>
 
@@ -583,9 +583,11 @@ h1 {
 ```
 ## OUTPUT:
 
+
 ![alt text](<thilack/restapp/static/Screenshot 2026-12-07 012057.png>)
 ![alt text](<thilack/restapp/static/Screenshot 2026-12-07 012106.png>)
-![alt text](<thilack/restapp/static/Screenshot 2026-12-07 012120.png>)
+![alt text](thilack/restapp/static/image.png)
+
 ![alt text](<thilack/restapp/static/Screenshot 2026-12-07 012129.png>)
 
 ## RESULT:
