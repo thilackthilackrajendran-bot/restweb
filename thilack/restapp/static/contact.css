@@ -1,0 +1,64 @@
+
+body {
+    margin: 0;
+    padding-bottom: 50px;
+    background-color: rgb(33, 216, 103);
+    background-image: url("KMS Hakkim .png");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Verdana, sans-serif;
+}
+
+.header {
+    float: right;
+    margin: 20px;
+    padding: 15px;
+    background-color: rgb(25, 239, 207);
+    border: 3px solid rgb(81, 0, 255);
+    border-radius: 10px;
+}
+
+.header a {
+    margin: 0 25px;
+    color: rgb(43, 0, 255);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: white;
+}
+
+h1 {
+    clear: both;
+    margin: 0 20px;
+    color: rgb(85, 0, 255);
+    font-size: 50px;
+    text-shadow: 3px 3px 5px black;
+}
+
+.details {
+    margin: 20px 60px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.details h2 {
+    margin: 20px 0 5px;
+    color: rgb(83, 9, 211);
+}
+
+.details p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 10px 0;
+    background-color: rgb(33, 178, 214);
+    color: rgb(55, 14, 187);
+    text-align: center;
+}
